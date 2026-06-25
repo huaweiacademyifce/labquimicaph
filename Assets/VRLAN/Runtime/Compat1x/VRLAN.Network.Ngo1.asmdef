@@ -1,0 +1,25 @@
+{
+    "name": "VRLAN.Network.Ngo1",
+    "rootNamespace": "VRLAN.Network",
+    "references": [
+        "Unity.Netcode.Runtime",
+        "Unity.Netcode.Components"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "VRLAN_NGO1"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.netcode.gameobjects",
+            "expression": "[1.0.0,2.0.0)",
+            "define": "VRLAN_NGO1"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -112,7 +112,7 @@ public class ReactionManager : MonoBehaviour
         {
             case IndicatorType.RepolhoRoxo:
                 ColorUtility.TryParseHtmlString("#5A2D82", out novaCor);
-                novaCor.a = 0.5f;
+                novaCor.a = 0.9f;
                 break;
 
             case IndicatorType.Fenolftaleina:

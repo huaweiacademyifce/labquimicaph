@@ -15,10 +15,22 @@
     <meta-data android:name="com.oculus.telemetry.project_guid" android:value="6f4fc9c4-9144-40d1-8cf7-720b97f8c780" />
     <meta-data android:name="com.oculus.supportedDevices" android:value="quest2|questpro|quest3|quest3s" tools:replace="android:value" />
   </application>
+
   <uses-feature android:name="android.hardware.vr.headtracking" android:version="1" android:required="true" />
   <uses-feature android:name="oculus.software.handtracking" android:required="false" />
   <uses-permission android:name="com.oculus.permission.HAND_TRACKING" />
   <uses-permission android:name="com.oculus.permission.USE_ANCHOR_API" />
   <uses-permission android:name="com.oculus.permission.USE_SCENE" />
+
+  <!-- ▼▼ VRLAN: teclado de sistema VR (digitar nome do aluno) ▼▼ -->
+  <uses-feature android:name="oculus.software.overlay_keyboard" android:required="false" />
+  <uses-permission android:name="com.oculus.permission.USE_VR_SYST_KEYBOARD" />
+
+  <!-- ▼▼ VRLAN: rede local / descoberta de host (NGO + UDP broadcast + MulticastLock) ▼▼ -->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+
   <horizonos:uses-horizonos-sdk horizonos:minSdkVersion="60" horizonos:targetSdkVersion="83" />
 </manifest>

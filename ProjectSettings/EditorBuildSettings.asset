@@ -5,9 +5,19 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/LabQuimica.unity
+    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 9fc0d4010bbf28b4594072e72b8655ab
+    path: Assets/Scenes/SM/QuestLobby.unity
+    guid: b11bba5cb86468644a982bc4efaaf243
+  - enabled: 1
+    path: Assets/Scenes/SM/TabletScene Teste.unity
+    guid: d29f32d5c8328a44f93bfcc1014849cb
+  - enabled: 1
+    path: Assets/Scenes/SM/SharedWorld 2.unity
+    guid: 773bea6e905e01b4ab7c32ec9577311b
   m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 9ef25d537cf458a488a1dd3845bc7acd, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6e408de88b4aec64fbf0b5d321f9540a, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 52816885983448b4b80401fa154d07f7, type: 2}
